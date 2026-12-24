@@ -43,7 +43,7 @@ You can find my CV [here](/files/Zhan_Song_Resume.pdf).
 # 🔬 Research Interests
 - Agentic AI
 - Electronic Design Automation
-- Combinatorial Optimization
+- Formal Methods
 
 <span class='anchor' id='publications'></span>
 
