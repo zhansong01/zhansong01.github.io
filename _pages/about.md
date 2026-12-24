@@ -80,7 +80,7 @@ You can find my CV [here](/files/Zhan_Song_Resume.pdf).
 <span class='anchor' id='work-experience'></span>
 
 # 💻 Work Experience
-- *May 2026 - Nov. 2026*, Research Intern, Design Automation Research Group, NVIDIA, Santa Clara, United States
+- *May 2026 - Nov. 2026*, Research Intern, Accelerators and VLSI Research, NVIDIA, Santa Clara, United States
 - *Jan. 2022 - Sep. 2022*, Software Engineer Intern, Payments & Risk Team, eBay, Shanghai, China
 
 <span class='anchor' id='open-source-frameworks'></span>
