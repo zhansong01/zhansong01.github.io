@@ -21,7 +21,7 @@ redirect_from:
 
 I am a third-year Computer Engineering Ph.D. student at the University of Maryland, College Park, advised by Prof. Cunxi Yu. I welcome collaboration on research projects - feel free to contact me at zhansong@umd.edu if you're interested in working together.
 
-You can find my CV [here](/files/cv.pdf).
+You can find my CV [here](/files/Zhan_Song_Resume.pdf).
 
 <span class='anchor' id='education'></span>
 
@@ -30,7 +30,7 @@ You can find my CV [here](/files/cv.pdf).
  
   Advisor: Prof. [Cunxi Yu](https://ycunxi.github.io/cunxiyu/)
 
-- *Sep. 2023 - June 2024*, M.S. in Computer Science and Engineering (Artificial Intelligence), University of California, San Diego, USA
+- *Sep. 2023 - June 2024*, M.S. in Computer Science, University of California, San Diego, USA
 
   Advisor: Prof. [Chung-Kuan Cheng](https://cseweb.ucsd.edu/~kuan/)
 
@@ -51,7 +51,9 @@ You can find my CV [here](/files/cv.pdf).
 
 - ESTATE: Timing-Aware Transistor Network Design Space Exploration via Equality Saturation, **Zhan Song**, Chia-Tung Ho, Xiangdong Wei, Vikram Suresh, Yaguang Li, Yin Zhang, Sheng-Jung Yu, Tsunghsun Hsieh, Abhishek Akkur, Brucek Khailany, Cunxi Yu, **DATE 2027**
 
-- [Structured Human-Like Agentic Flow for RTL Design](https://openreview.net/pdf?id=jV4t9gy08G), Yu-Tung Liu, **Zhan Song**, Chenhui Deng, Chia-Tung Ho, Cunxi Yu, **NeurIPS 2026**
+- [ORBIT: Exact Symmetry Reduction for Distributed Training Simulation](https://arxiv.org/pdf/2612.36121), **Zhan Song**, Bahar Asgari, Cunxi Yu, **arXiv 2026**
+
+- [Structured Human-Like Agentic RTL Design Flow](https://openreview.net/pdf?id=jV4t9gy08G), Yu-Tung Liu, **Zhan Song**, Chenhui Deng, Chia-Tung Ho, Cunxi Yu, **NeurIPS 2026**
 
 - [TOPCELL: Topology Optimization of Standard Cell via LLMs](https://arxiv.org/pdf/2604.14237), **Zhan Song**, Yu-Tung Liu, Chen Chen, Guoheng Sun, Jiaqi Yin, Chia-tung Ho, Ang Li, Haoxing Ren, Cunxi Yu, **DAC 2026**
 
@@ -84,6 +86,7 @@ You can find my CV [here](/files/cv.pdf).
 <span class='anchor' id='open-source-frameworks'></span>
 
 # 🛠️ Open-Source Frameworks
+- [ORBIT](https://github.com/Yu-Maryland/ORBIT): Exact Symmetry Reduction for Distributed Training Simulation
 - [ReVEAL](https://github.com/chestercc1997/Re_VEAL): GNN-Guided Reverse Engineering for Formal Verification of Optimized Multipliers
 - [HEC](https://github.com/Yu-Maryland/HEC): Equivalence Verification Checking for Code Transformation via Equality Saturation
 - [e-boost](https://github.com/Yu-Maryland/e-boost): Boosted E-Graph Extraction with Adaptive Heuristics and Exact Solving
